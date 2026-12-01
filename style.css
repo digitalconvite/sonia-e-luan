@@ -76,7 +76,7 @@ html, body {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 50%;
+  width: 70%;
   margin: 5px 0 20px;
 }
 
@@ -95,7 +95,7 @@ html, body {
 
 .couple-names {
   font-family: var(--font-cursive);
-  font-size: 3.8rem;
+  font-size: 1.8rem;
   color: var(--primary-color);
   line-height: 1.1;
   margin: 10px 0 20px;
